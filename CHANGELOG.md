@@ -4,6 +4,10 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Ce 
 
 ## [Non publié]
 
+### Corrigé
+
+- Page de présentation : `uploadDate` de la vidéo au format ISO 8601 complet avec fuseau horaire (`2026-10-14T00:00:00+02:00`), comme le demande la Search Console.
+
 ## [1.4.0] - 2026-11-11
 
 ### Ajouté

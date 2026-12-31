@@ -1,12 +1,12 @@
 # GPC-ONR: Prioritisation Grid for the Targets of the Sustainable IT Objectives
 
-🇫🇷 [Lire en français](README.md)
+🇫🇷 [Lire en français](README.md) · 🇩🇪 [Auf Deutsch lesen](README.de.md)
 
 [![Script licence: EUPL-1.2](https://img.shields.io/badge/Scripts-EUPL--1.2-blue.svg)](LICENSE)
 [![Content licence: CC BY 4.0](https://img.shields.io/badge/Content-CC%20BY%204.0-blue.svg)](LICENSES/CC-BY-4.0.txt)
 [![Format](https://img.shields.io/badge/Format-XLSX%20%7C%20JSON%20%7C%20CSV-green.svg)](data/)
 [![Institut du Numérique Responsable](https://img.shields.io/badge/Publisher-INR-orange.svg)](https://institutnr.org/)
-[![Targets](https://img.shields.io/badge/ONR%20targets-32-lightgrey.svg)](docs/referentiel-onr.md)
+[![Targets](https://img.shields.io/badge/ONR%20targets-32-lightgrey.svg)](docs/referentiel-onr.en.md)
 [![Documentation](https://img.shields.io/badge/Documentation-online-blue.svg)](https://institut-du-numerique-responsable.github.io/GPC-ONR/)
 [![Latest version](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/GPC-ONR?label=Version)](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR/releases/latest)
 [![Data validation](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR/actions/workflows/validate.yml/badge.svg)](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR/actions/workflows/validate.yml)
@@ -23,9 +23,9 @@ It is an aid to collective decision-making. No compliance score, no label.
 
 ## Download the workbook
 
-> **[⬇ Download the blank grid (Excel)](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR/releases/latest/download/INR_GPC_ONR_Template.xlsx)**
+> **[⬇ Download the blank grid in English (Excel)](langues/en/GPC-ONR_EN_Template.xlsx)**
 >
-> **[⬇ Download the completed example (Excel)](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR/releases/latest/download/INR_GPC_ONR_Exemple.xlsx)**
+> **[⬇ Download the completed example in English (Excel)](langues/en/GPC-ONR_EN_Example.xlsx)**
 
 > **New: two alternative versions**, offered by LaNum Pays Basque for the audiences it supports in the European NÉONUM project: [⬇ local authorities](secteurs/collectivites/GPC-ONR_collectivites_Template.xlsx) · [⬇ higher education and research](secteurs/enseignement-superieur/GPC-ONR_enseignement-superieur_Template.xlsx). [Find out more](#sector-versions)
 
@@ -67,7 +67,7 @@ Differences from the common grid:
 
 - **The 32 targets keep their code and meaning.** LaNum changed their wording and examples: residents, staff and elected representatives for local authorities; students, teachers and researchers for higher education. You can compare your results with those of the common grid.
 - **The “Cibles métier” (sector targets) sheet adds sector-specific targets**: 8 for local authorities, 5 for higher education. It calculates their priority, but the results sheets do not include them.
-- **Each target refers to the Sustainable Development Goals (SDGs).** Many local authorities and institutions track the SDGs in a label or a sustainable development report. You start from this framework and connect sustainable IT to it. See [SDG coverage](docs/couverture-odd.md).
+- **Each target refers to the Sustainable Development Goals (SDGs).** Many local authorities and institutions track the SDGs in a label or a sustainable development report. You start from this framework and connect sustainable IT to it. See [SDG coverage](docs/couverture-odd.en.md).
 
 LaNum and the INR regard these versions as a **working basis**. Test them with your teams and report your feedback in an [issue](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR/issues). To modify a version or create another one, follow [secteurs/README.md](secteurs/README.md).
 
@@ -84,12 +84,12 @@ LaNum and the INR regard these versions as a **working basis**. Test them with y
 ## Quick start
 
 1. Open the workbook downloaded above with Excel, LibreOffice Calc or any spreadsheet software compatible with `.xlsx`. It uses no macros: there is nothing to enable.
-2. Fill in the **`Contexte`** (context) tab: organisation, participants, date. This is what will make your successive assessments comparable.
+2. Fill in the **`Context`** tab: organisation, participants, date. This is what will make your successive assessments comparable.
 3. Go through the **`ONR 1`** to **`ONR 5`** tabs. For each target, score the **importance** (0–3) and the **current performance** (1–4), then describe the benefits and risks, what is already done, the strengths and weaknesses, and the proposed actions.
-4. Read the **`Résultats détaillés`** (detailed results) and **`Résultats synthèse`** (summary results) tabs: the urgent and priority targets form your first-rank plan.
+4. Read the **`Detailed results`** and **`Summary results`** tabs: the urgent and priority targets form your first-rank plan.
 
 > [!TIP]
-> Work through the grid alone for a first overview, then as a group. Maturity shows in the gap between two assessments, not in the absolute value of a score. See **`INR_GPC_ONR Exemple.xlsx`** for the level of detail expected.
+> Work through the grid alone for a first overview, then as a group. Maturity shows in the gap between two assessments, not in the absolute value of a score. See **[the completed example](langues/en/GPC-ONR_EN_Example.xlsx)** for the level of detail expected.
 
 ## The 5 areas and 32 targets
 
@@ -101,7 +101,7 @@ LaNum and the INR regard these versions as a **working basis**. Test them with y
 | **ONR 4: Resilience and strategy** | Use sustainable IT to help the organisation cope with difficulties and adapt | Resilience | 4 |
 | **ONR 5: Management** | Give meaning to work and preserve the people and resources our activities need | Values | 7 |
 
-The full text of the 32 targets is available here: **[docs/referentiel-onr.md](docs/referentiel-onr.md)**. The targets are worded in plain language, with an **En bref** (in brief) summary and, in an appendix, the original wording of the charter.
+The full text of the 32 targets is available here: **[docs/referentiel-onr.en.md](docs/referentiel-onr.en.md)**. The targets are worded in plain language, with an **En bref** (in brief) summary and, in an appendix, the original wording of the charter.
 
 These objectives come from the charter of the [Institut du Numérique Responsable](https://institutnr.org/), which formalises the commitments an organisation (company, non-profit, micro-enterprise or SME, public body) makes on the environmental, social and ethical impacts of digital technology.
 
@@ -118,7 +118,7 @@ Two scores are enough: the **importance of the target** to the organisation (0 t
 
 A target left blank counts as **not completed**, never as not a priority. This shows you what you still need to document.
 
-Full method, detailed scales and conditions of validity: **[docs/methodologie.md](docs/methodologie.md)**.
+Full method, detailed scales and conditions of validity: **[docs/methodologie.en.md](docs/methodologie.en.md)**.
 
 ## Repository contents
 
@@ -145,9 +145,11 @@ GPC-ONR/
 │   ├── logos/                           Logos of the co-publishers inserted in the workbooks
 │   ├── collectivites/                   referentiel.json (source), generated CSV and workbook
 │   └── enseignement-superieur/          referentiel.json (source), generated CSV and workbook
+├── langues/                             English and German workbooks, with their translation files
 ├── scripts/
 │   ├── validate_data.py                 Data consistency check
 │   ├── couverture_odd.py                SDG coverage indicators
+│   ├── build_langues.py                 Generates the English and German workbooks
 │   └── build_secteurs.py                Generates CSV, workbooks and pages of the sector versions
 ├── .github/
 │   ├── workflows/pages.yml              Website build and publication
@@ -186,11 +188,11 @@ These files are derived from the `.xlsx` workbooks, which remain the reference s
 
 | Document | Content |
 |---|---|
-| [ONR framework](docs/referentiel-onr.md) | The 5 areas and all 32 targets |
-| [Methodology](docs/methodologie.md) | How to fill in the grid and read the results |
-| [Annotated example](docs/exemple-commente.md) | Detailed fictional case, target by target |
-| [FAQ](docs/faq.md) | Scope, duration, audience, difference between template and example |
-| [SDG coverage](docs/couverture-odd.md) | Links between targets and SDGs, coverage indicators |
+| [ONR framework](docs/referentiel-onr.en.md) | The 5 areas and all 32 targets |
+| [Methodology](docs/methodologie.en.md) | How to fill in the grid and read the results |
+| [Annotated example](docs/exemple-commente.en.md) | Detailed fictional case, target by target |
+| [FAQ](docs/faq.en.md) | Scope, duration, audience, difference between template and example |
+| [SDG coverage](docs/couverture-odd.en.md) | Links between targets and SDGs, coverage indicators |
 | [Local authorities](docs/secteurs/collectivites.md) | Sector version: reworded targets and sector targets |
 | [Higher education and research](docs/secteurs/enseignement-superieur.md) | Sector version: reworded targets and sector targets |
 | [Contributors](CONTRIBUTORS.md) | Credits and conditions for being added |
@@ -234,10 +236,17 @@ The INR is a non-profit association that brings public and private organisations
 
 | Contributor | Role |
 |---|---|
-| **Vincent Courboulay** | Institut du Numérique Responsable |
+| **Vincent Courboulay** ([@vincentcourboulay](https://github.com/vincentcourboulay)) | Institut du Numérique Responsable |
 | **Benjamin Duthil** | Institut du Numérique Responsable |
 | **Nathalie Sauzeau** | Institut du Numérique Responsable |
-| **Guillaume Gallon** | Institut du Numérique Responsable |
+| **Timothé Gratuze** | EIGSI La Rochelle, sustainable IT specialisation: first version of the grid |
+| **Antonio Neves** | EIGSI La Rochelle, sustainable IT specialisation: first version of the grid |
+| **Emma Robin** | EIGSI La Rochelle, sustainable IT specialisation: first version of the grid |
+| **Christ'All Tobossi** | EIGSI La Rochelle, sustainable IT specialisation: first version of the grid |
+| **Shiqi Wang** | EIGSI La Rochelle, sustainable IT specialisation: first version of the grid |
+| **Annick Dalmagne** | aNTIC Pays Basque: adaptation of the grid for local authorities (2024) |
+| **Emmanuel Arrechea** ([@earrechea](https://github.com/earrechea)) | aNTIC Pays Basque: adaptation of the grid for local authorities (2024) |
+| **Guillaume Gallon** ([@gridboy](https://github.com/gridboy)) | Institut du Numérique Responsable |
 
 **LaNum Pays Basque** designed the versions for local authorities and for higher education and research, as part of the European **NÉONUM** project. The INR co-publishes them.
 

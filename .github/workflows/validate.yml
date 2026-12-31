@@ -26,6 +26,12 @@ jobs:
             || { echo "::error::Fichiers générés obsolètes : lancer python scripts/build_secteurs.py et commiter le résultat."; exit 1; }
           python scripts/couverture_odd.py > /dev/null
 
+      - name: Vérifier que les classeurs traduits sont à jour
+        run: |
+          python scripts/build_langues.py
+          git diff --exit-code -- langues \
+            || { echo "::error::Classeurs traduits obsolètes : lancer python scripts/build_langues.py et commiter le résultat."; exit 1; }
+
       - name: Vérifier CITATION.cff
         run: |
           pip install cffconvert

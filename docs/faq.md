@@ -1,3 +1,8 @@
+---
+title: "Questions fréquentes"
+description: "Durée, public, calcul des priorités, compatibilité avec Excel et LibreOffice, licence : les réponses aux questions sur la grille GPC-ONR."
+---
+
 # Questions fréquentes
 
 ## Qu'est-ce que la GPC-ONR ?

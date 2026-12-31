@@ -1,3 +1,8 @@
+---
+title: "Prioriser ses objectifs de numérique responsable"
+description: "Grille Excel libre et gratuite pour classer les 32 cibles du numérique responsable par ordre de priorité. Modèle vierge et exemple rempli à télécharger."
+---
+
 # GPC-ONR
 
 **Grille de Priorisation des Cibles des Objectifs du Numérique Responsable.** Un outil libre d'auto-évaluation et de priorisation participative, publié par l'[Institut du Numérique Responsable](https://institutnr.org).
@@ -9,6 +14,8 @@ La GPC-ONR répond à une question simple et rarement traitée de front : parmi 
 
 [⬇ Télécharger la grille vierge](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR/releases/latest/download/INR_GPC_ONR_Template.xlsx){ .md-button .md-button--primary }
 [⬇ Télécharger l'exemple rempli](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR/releases/latest/download/INR_GPC_ONR_Exemple.xlsx){ .md-button }
+
+[Read this page in English, with the English workbooks](https://institut-du-numerique-responsable.github.io/GPC-ONR/en/){ lang=en hreflang=en } · [Diese Seite auf Deutsch lesen, mit den deutschen Arbeitsmappen](https://institut-du-numerique-responsable.github.io/GPC-ONR/de/){ lang=de hreflang=de }
 
 [▶ Voir la démonstration en une minute](presentation.html){ .md-button }
 

@@ -4,6 +4,14 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Ce 
 
 ## [Non publié]
 
+### Ajouté
+
+- Versions anglaise et allemande de la grille vierge et de l'exemple rempli, dans `langues/`. `scripts/build_langues.py` les génère à partir des classeurs français et des traductions de `langues/en.json` et `langues/de.json` : formules, graphiques et mises en forme sont identiques.
+- README en allemand (`README.de.md`).
+- Site de documentation en anglais et en allemand, avec un sélecteur de langue. Les adresses des pages françaises ne changent pas. Les versions sectorielles et la page de présentation restent en français.
+- Référencement : titre et description propres à chaque page, liens `hreflang` complets entre les trois langues.
+- Crédits : élèves de l'EIGSI La Rochelle qui ont créé la grille, contributeurs de l'aNTIC Pays Basque et travaux d'origine (GPC-ODD).
+
 ### Corrigé
 
 - Page de présentation : `uploadDate` de la vidéo au format ISO 8601 complet avec fuseau horaire (`2026-10-14T00:00:00+02:00`), comme le demande la Search Console.

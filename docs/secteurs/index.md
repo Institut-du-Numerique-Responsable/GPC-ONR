@@ -1,3 +1,8 @@
+---
+title: "Versions collectivités et enseignement supérieur"
+description: "Deux versions de la grille GPC-ONR adaptées par LaNum Pays Basque aux collectivités territoriales et à l'enseignement supérieur et la recherche."
+---
+
 # Versions alternatives
 
 ![Institut du Numérique Responsable](../assets/logo-inr.webp){ height=44 style="vertical-align:middle" }

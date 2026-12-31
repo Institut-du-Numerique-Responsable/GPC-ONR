@@ -1,3 +1,8 @@
+---
+title: "Les 32 cibles du numérique responsable (ONR)"
+description: "Les 5 axes et 32 cibles des Objectifs du Numérique Responsable en langage clair : sobriété, inclusion, RSE, résilience et management."
+---
+
 # Référentiel des Objectifs du Numérique Responsable (ONR)
 
 Les 5 axes et 32 cibles de la charte des Objectifs du Numérique Responsable de l'[Institut du Numérique Responsable](https://institutnr.org), tels qu'utilisés par la grille GPC-ONR.

@@ -1,3 +1,8 @@
+---
+title: "Exemple d'évaluation numérique responsable commenté"
+description: "Cinq cibles de sobriété numérique évaluées par une organisation fictive : notes, justifications, points forts et faibles, actions proposées."
+---
+
 # Exemple commenté
 
 Extrait du classeur `INR_GPC_ONR Exemple.xlsx` : une organisation fictive ayant renseigné une partie des 32 cibles. Il montre le niveau de détail attendu dans les colonnes texte, qui portent l'essentiel de la valeur de l'exercice.

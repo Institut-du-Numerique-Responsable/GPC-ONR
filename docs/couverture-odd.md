@@ -1,3 +1,8 @@
+---
+title: "Numérique responsable et ODD : table de correspondance"
+description: "Comment les 32 cibles du numérique responsable contribuent aux 17 Objectifs de développement durable, avec les indicateurs de couverture."
+---
+
 # Couverture des ODD
 
 Comment les 32 cibles des ONR contribuent aux 17 Objectifs de développement durable (ODD) de l'Agenda 2030, et quels indicateurs suivre pour observer cette couverture.

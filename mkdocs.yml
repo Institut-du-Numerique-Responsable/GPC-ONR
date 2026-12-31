@@ -34,7 +34,6 @@ theme:
         icon: material/weather-sunny
         name: Passer en thème clair
   features:
-    - navigation.instant
     - navigation.tracking
     - navigation.top
     - navigation.footer
@@ -72,10 +71,79 @@ markdown_extensions:
 
 hooks:
   - hooks/sitemap_pages_html.py
+  - hooks/hreflang.py
 
 plugins:
   - search:
-      lang: fr
+      lang: [fr, en, de]
+  # Une page traduite porte le suffixe de sa langue : faq.en.md, faq.de.md.
+  # Les versions sectorielles et la présentation n'existent qu'en français.
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: false
+      languages:
+        - locale: fr
+          name: Français
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_description: "Prioritisation Grid for the Targets of the Sustainable IT Objectives. A free tool for self-assessment and participatory prioritisation, published by the Institut du Numérique Responsable."
+          copyright: "Published by the Institut du Numérique Responsable: content under CC BY 4.0, scripts under EUPL-1.2"
+          theme:
+            palette:
+              - media: "(prefers-color-scheme: light)"
+                scheme: default
+                primary: teal
+                accent: deep orange
+                toggle:
+                  icon: material/weather-night
+                  name: Switch to dark mode
+              - media: "(prefers-color-scheme: dark)"
+                scheme: slate
+                primary: teal
+                accent: deep orange
+                toggle:
+                  icon: material/weather-sunny
+                  name: Switch to light mode
+          nav:
+            - Home: index.md
+            - The 32 targets: referentiel-onr.md
+            - Methodology: methodologie.md
+            - Annotated example: exemple-commente.md
+            - SDG coverage: couverture-odd.md
+            - FAQ: faq.md
+            - Contributors: contributeurs.md
+        - locale: de
+          name: Deutsch
+          build: true
+          site_description: "Raster zur Priorisierung der Zielvorgaben der verantwortungsvollen Digitalisierung. Freies Werkzeug zur Selbstbewertung und gemeinsamen Priorisierung, herausgegeben vom Institut du Numérique Responsable."
+          copyright: "Herausgegeben vom Institut du Numérique Responsable: Inhalte unter CC BY 4.0, Skripte unter EUPL-1.2"
+          theme:
+            palette:
+              - media: "(prefers-color-scheme: light)"
+                scheme: default
+                primary: teal
+                accent: deep orange
+                toggle:
+                  icon: material/weather-night
+                  name: Dunkles Design aktivieren
+              - media: "(prefers-color-scheme: dark)"
+                scheme: slate
+                primary: teal
+                accent: deep orange
+                toggle:
+                  icon: material/weather-sunny
+                  name: Helles Design aktivieren
+          nav:
+            - Startseite: index.md
+            - Die 32 Zielvorgaben: referentiel-onr.md
+            - Methodik: methodologie.md
+            - Kommentiertes Beispiel: exemple-commente.md
+            - Abdeckung der SDGs: couverture-odd.md
+            - Häufige Fragen: faq.md
+            - Mitwirkende: contributeurs.md
 
 # Les liens vers data/, CITATION.cff et les classeurs pointent vers des fichiers
 # copiés à la racine du site par le workflow de publication : MkDocs ne les voit

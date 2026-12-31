@@ -465,6 +465,12 @@ def construire_doc(variante, axes, cibles, cibles_metier, liens, chemin_xlsx):
         + "".join(", " + l["cible_odd"] for l in par_cible[code] if l["lien"] == "contributif")
     )
     lignes = [
+        "---",
+        f'title: "Numérique responsable : {variante["nom"]}"',
+        f'description: "Grille GPC-ONR adaptée, {variante["nom"].lower()} : les 32 cibles du numérique '
+        f'responsable reformulées et {len(cibles_metier)} cibles propres au secteur."',
+        "---",
+        "",
         f"# {variante['nom']}",
         "",
         f"Pour : {variante['public'][0].lower() + variante['public'][1:]}.",

@@ -1,3 +1,8 @@
+---
+title: "Numérique responsable : Enseignement supérieur et recherche"
+description: "Grille GPC-ONR adaptée, enseignement supérieur et recherche : les 32 cibles du numérique responsable reformulées et 5 cibles propres au secteur."
+---
+
 # Enseignement supérieur et recherche
 
 Pour : universités, écoles, instituts, organismes et laboratoires de recherche, CROUS et services interuniversitaires.

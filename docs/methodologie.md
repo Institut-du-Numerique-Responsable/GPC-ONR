@@ -1,3 +1,8 @@
+---
+title: "Méthodologie : évaluer et prioriser les 32 cibles"
+description: "Remplir la grille en 5 étapes : échelles de notation, matrice importance × niveau actuel, lecture des résultats et organisation d'un atelier."
+---
+
 # Méthodologie de la GPC-ONR
 
 Comment remplir la Grille de Priorisation des Cibles des Objectifs du Numérique Responsable, et comment sont calculés les niveaux de priorité.

@@ -1,3 +1,8 @@
+---
+title: "Numérique responsable : Collectivités territoriales"
+description: "Grille GPC-ONR adaptée, collectivités territoriales : les 32 cibles du numérique responsable reformulées et 8 cibles propres au secteur."
+---
+
 # Collectivités territoriales
 
 Pour : communes, intercommunalités, départements, régions et leurs groupements (syndicats, opérateurs publics de services numériques).

@@ -1,6 +1,6 @@
 # GPC-ONR : Grille de Priorisation des Cibles des Objectifs du Numérique Responsable
 
-🇬🇧 [English version](README.en.md)
+🇬🇧 [English version](README.en.md) · 🇩🇪 [Deutsche Fassung](README.de.md)
 
 [![Licence des scripts : EUPL-1.2](https://img.shields.io/badge/Scripts-EUPL--1.2-blue.svg)](LICENSE)
 [![Licence des contenus : CC BY 4.0](https://img.shields.io/badge/Contenus-CC%20BY%204.0-blue.svg)](LICENSES/CC-BY-4.0.txt)
@@ -234,10 +234,17 @@ L'INR est une association qui fédère organisations publiques et privées autou
 
 | Contributeur | Rôle |
 |---|---|
-| **Vincent Courboulay** | Institut du Numérique Responsable |
+| **Vincent Courboulay** ([@vincentcourboulay](https://github.com/vincentcourboulay)) | Institut du Numérique Responsable |
 | **Benjamin Duthil** | Institut du Numérique Responsable |
 | **Nathalie Sauzeau** | Institut du Numérique Responsable |
-| **Guillaume Gallon** | Institut du Numérique Responsable |
+| **Timothé Gratuze** ([@timothegratuze](https://github.com/timothegratuze)) | EIGSI La Rochelle, dominante Numérique Responsable : première version de la grille |
+| **Antonio Neves** | EIGSI La Rochelle, dominante Numérique Responsable : première version de la grille |
+| **Emma Robin** | EIGSI La Rochelle, dominante Numérique Responsable : première version de la grille |
+| **Christ'All Tobossi** | EIGSI La Rochelle, dominante Numérique Responsable : première version de la grille |
+| **Shiqi Wang** | EIGSI La Rochelle, dominante Numérique Responsable : première version de la grille |
+| **Annick Dalmagne** | aNTIC Pays Basque : adaptation de la grille pour les collectivités (2024) |
+| **Emmanuel Arrechea** ([@earrechea](https://github.com/earrechea)) | aNTIC Pays Basque : adaptation de la grille pour les collectivités (2024) |
+| **Guillaume Gallon** ([@gridboy](https://github.com/gridboy)) | Institut du Numérique Responsable |
 
 **LaNum Pays Basque** a conçu les versions pour les collectivités territoriales et pour l'enseignement supérieur et la recherche, dans le cadre du projet européen **NÉONUM**. L'INR les co-édite.
 

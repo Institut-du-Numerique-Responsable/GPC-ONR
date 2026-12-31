@@ -12,6 +12,12 @@ Toute contribution (correction de bug, nouvelle fonctionnalité, documentation) 
 4.  **Signez vos commits** (voir section 3 ci-dessous).
 5.  Soumettez une **Pull Request**.
 
+### Traductions
+
+Les pages du site traduites portent le suffixe de leur langue : `docs/faq.en.md`, `docs/faq.de.md`. Si vous modifiez une page française, adaptez aussi ses deux traductions.
+
+Les classeurs anglais et allemands se construisent à partir des classeurs français. Pour corriger une traduction, modifiez `langues/en.json` ou `langues/de.json`, puis lancez `python scripts/build_langues.py`. Si vous changez un texte des classeurs français, traduisez-le aussi dans ces deux fichiers : le script signale les textes sans traduction et la validation de la pull request échoue.
+
 ## 2. Certificat d'origine du développeur (DCO)
 
 Version 1.1 Copyright (C) 2004, 2006 La Fondation Linux et ses contributeurs.

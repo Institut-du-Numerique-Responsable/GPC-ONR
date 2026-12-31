@@ -1,5 +1,7 @@
 # GPC-ONR : Grille de Priorisation des Cibles des Objectifs du Numérique Responsable
 
+🇬🇧 [English version](README.en.md)
+
 [![Licence des scripts : EUPL-1.2](https://img.shields.io/badge/Scripts-EUPL--1.2-blue.svg)](LICENSE)
 [![Licence des contenus : CC BY 4.0](https://img.shields.io/badge/Contenus-CC%20BY%204.0-blue.svg)](LICENSES/CC-BY-4.0.txt)
 [![Format](https://img.shields.io/badge/Format-XLSX%20%7C%20JSON%20%7C%20CSV-green.svg)](data/)

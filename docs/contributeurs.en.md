@@ -22,7 +22,7 @@ Engineering students in the sustainable IT specialisation at EIGSI La Rochelle c
 
 | Contributor | Contribution |
 |---|---|
-| **Timothé Gratuze** | Creation of the grid |
+| **Timothé Gratuze** ([@timothegratuze](https://github.com/timothegratuze)) | Creation of the grid |
 | **Antonio Neves** | Creation of the grid |
 | **Emma Robin** | Creation of the grid |
 | **Christ'All Tobossi** | Creation of the grid |

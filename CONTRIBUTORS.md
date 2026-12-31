@@ -13,7 +13,7 @@ L'**Institut du Numérique Responsable (INR)** publie la GPC-ONR, issue d'un tra
 
 Des élèves ingénieurs de la dominante Numérique Responsable de l'EIGSI La Rochelle ont créé la grille pour l'INR.
 
-- **Timothé Gratuze**
+- **Timothé Gratuze** ([@timothegratuze](https://github.com/timothegratuze))
 - **Antonio Neves**
 - **Emma Robin**
 - **Christ'All Tobossi**

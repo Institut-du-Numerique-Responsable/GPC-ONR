@@ -22,7 +22,7 @@ Studierende der Ingenieurschule EIGSI La Rochelle mit Schwerpunkt verantwortungs
 
 | Mitwirkende | Beitrag |
 |---|---|
-| **Timothé Gratuze** | Entwicklung des Rasters |
+| **Timothé Gratuze** ([@timothegratuze](https://github.com/timothegratuze)) | Entwicklung des Rasters |
 | **Antonio Neves** | Entwicklung des Rasters |
 | **Emma Robin** | Entwicklung des Rasters |
 | **Christ'All Tobossi** | Entwicklung des Rasters |

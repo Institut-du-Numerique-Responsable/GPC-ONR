@@ -22,7 +22,7 @@ Des élèves ingénieurs de la dominante Numérique Responsable de l'EIGSI La Ro
 
 | Contributeur | Contribution |
 |---|---|
-| **Timothé Gratuze** | Création de la grille |
+| **Timothé Gratuze** ([@timothegratuze](https://github.com/timothegratuze)) | Création de la grille |
 | **Antonio Neves** | Création de la grille |
 | **Emma Robin** | Création de la grille |
 | **Christ'All Tobossi** | Création de la grille |

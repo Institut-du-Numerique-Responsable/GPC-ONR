@@ -239,7 +239,7 @@ The INR is a non-profit association that brings public and private organisations
 | **Vincent Courboulay** ([@vincentcourboulay](https://github.com/vincentcourboulay)) | Institut du Numérique Responsable |
 | **Benjamin Duthil** | Institut du Numérique Responsable |
 | **Nathalie Sauzeau** | Institut du Numérique Responsable |
-| **Timothé Gratuze** | EIGSI La Rochelle, sustainable IT specialisation: first version of the grid |
+| **Timothé Gratuze** ([@timothegratuze](https://github.com/timothegratuze)) | EIGSI La Rochelle, sustainable IT specialisation: first version of the grid |
 | **Antonio Neves** | EIGSI La Rochelle, sustainable IT specialisation: first version of the grid |
 | **Emma Robin** | EIGSI La Rochelle, sustainable IT specialisation: first version of the grid |
 | **Christ'All Tobossi** | EIGSI La Rochelle, sustainable IT specialisation: first version of the grid |
